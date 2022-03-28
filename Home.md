@@ -5,9 +5,7 @@ Feitian mobile reader SDK support all Feitian smart card reader, the reader deve
 The mobile SDK support all of those interfaces.
 
 # Implementation of SDK
-All Feitian readers are accor
-![Uploading Screen Shot 2022-03-28 at 2.51.34 PM.png…]()
-dance with [CCID Standard](https://usb.org/sites/default/files/DWG_Smart-Card_CCID_Rev110.pdf), which is industry standard.
+All Feitian readers are accordance with [CCID Standard](https://usb.org/sites/default/files/DWG_Smart-Card_CCID_Rev110.pdf), which is industry standard.
 on linux and macOS, there have open source driver: https://github.com/LudovicRousseau/CCID. windows system already integrated CCID driver inside windows system, so which means the reader is plug in and play with USB interface, not for Bluetooth interface(need install driver on Windows if you plan using bluetooth as communication interface).
 
 ## iOS
